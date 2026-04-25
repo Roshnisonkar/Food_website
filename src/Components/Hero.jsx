@@ -113,7 +113,7 @@ export default function Hero() {
           </div>
 
           <Image
-            src="/images/Hero.png"
+            src="/Images/Hero.png"
             alt="hero"
             width={500}
             height={500}
